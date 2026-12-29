@@ -1,4 +1,4 @@
-L4mp 1.1.7 for World of Tanks EU 2.4.2.2
+L4mp 2.0 for World of Tanks EU 2.4.2.2
 =========================================
 1. Unpack the WHOLE zip to a folder (do not run the exe from inside the zip).
    Keep "L4mp-Installer.exe" and the "payload" folder together.

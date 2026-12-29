@@ -6,7 +6,7 @@ public class Mod {
     public string[] Name; public string[] Short; public string[] Extra;
 }
 public static partial class Data {
-    public const string AppVer = "1.1.7";
+    public const string AppVer = "2.0";
     public const string GameVer = "2.4.2.2";
     public static readonly string[] LangNames = { "English", "Polski", "Deutsch", "\u0420\u0443\u0441\u0441\u043a\u0438\u0439", "Eesti" };
     public static readonly Mod[] Mods = new Mod[] {

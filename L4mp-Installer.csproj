@@ -8,9 +8,9 @@
     <Nullable>disable</Nullable>
     <AssemblyName>L4mp-Installer</AssemblyName>
     <RootNamespace>L4mpInstaller</RootNamespace>
-    <Version>1.1.7</Version>
-    <AssemblyVersion>1.1.7.0</AssemblyVersion>
-    <FileVersion>1.1.7.0</FileVersion>
+    <Version>2.0.0</Version>
+    <AssemblyVersion>2.0.0.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
     <Company>L4mp</Company>
     <Product>L4mp Installer</Product>
     <Description>L4mp Installer for World of Tanks EU</Description>

@@ -2,7 +2,7 @@
 # assembles out\L4mp-<ver>\ and makes out\L4mp-<ver>-UNZIP-FIRST.zip. Needs the .NET SDK (8 or newer). No network use.
 # To update a module: put the new .wotmod into payload\mods, delete the old one of the same module, run release.cmd.
 $ErrorActionPreference = 'Stop'
-$ver = '1.1.7'
+$ver = '2.0'
 $root = $PSScriptRoot
 Set-Location $root
 
