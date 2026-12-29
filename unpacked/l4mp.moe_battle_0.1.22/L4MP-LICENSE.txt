@@ -1,0 +1,28 @@
+L4mp Modpack - Personal Use License
+Copyright (c) 2026 the respective L4mp rights holders. All rights reserved.
+
+Scope
+These terms cover the original material in this release for which L4mp
+holds the necessary rights, including original mod code, installer code,
+artwork, documentation, and the compilation of the pack.
+
+Permission
+If you receive this release through an authorized channel, you may install
+and use it for your own personal, non-commercial gameplay.
+
+Redistribution and other modpacks
+Prior written permission from the applicable L4mp rights holder is required
+to redistribute, upload, mirror, sell, sublicense, or share the pack or any
+covered part of it, whether as supplied or modified. This applies to public
+and private distribution, whether free or paid. Prior written permission is
+also required to include or reuse covered material in another modpack.
+You may share a link to an authorized download.
+
+Third-party material
+Third-party material, including OpenWG Gameface and any Wargaming code,
+resources, or trademarks, remains subject to its applicable terms. These
+terms do not restrict rights granted by third-party licenses. See the
+LICENSES directory in the distribution for the OpenWG Gameface MIT notice.
+
+Statutory rights
+Nothing in these terms limits rights that cannot lawfully be restricted.

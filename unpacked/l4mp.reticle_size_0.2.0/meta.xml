@@ -1,0 +1,1 @@
+<root><id>l4mp.reticle_size</id><version>0.2.0</version><name>L4mp Reticle Calibration</name><author>L4mp</author><description>Own implementation of a BRS-like display calibration (1/1.71). Separate additional reduction, zero in this pack. Native shot inputs and replay sizes retained.</description></root>

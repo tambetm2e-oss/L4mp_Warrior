@@ -1,0 +1,63 @@
+.App_base_cb80c.App_base__isHorizontal_d22b0{width:648rem;height:420rem}
+.App_base_cb80c .App_platoon_ee8e8{background:#10191f;border-top:3rem solid #ffb557}
+.App_base_cb80c.App_base__isHorizontal_d22b0 .App_platoon_ee8e8{width:396rem}
+.App_base_cb80c .Header_base_fcc17{height:55rem;padding:12rem;background-color:#27353d}
+.App_base_cb80c .Slots_base_e5755{flex-direction:column;justify-content:flex-start;padding:0 10rem;margin:4rem 0}
+.App_base_cb80c .Player_base_ae603,.App_base_cb80c .NoPlayer_base_c2c8b{width:100%;height:72rem;margin:0 0 4rem;background:#1d2b34!important;border-left:3rem solid #536976;border-radius:4rem}
+.App_base_cb80c .Player_name_d8c94{max-width:205rem;margin:8rem 0 0 50rem;color:#f6f4ea}
+.App_base_cb80c .Player_vehicleImage_c078c{width:100rem;height:64rem;left:2rem;bottom:2rem}
+.App_base_cb80c .Player_footer_c44ae{bottom:11rem;left:100rem;right:4rem}
+.App_base_cb80c .Player_voice_c80b6{width:100%;height:100%;top:0;left:0}
+.App_base_cb80c .Player_readiness__isReady_beca5{width:100%;bottom:0;background-color:#7dc75c;height:3rem}
+.App_base_cb80c .NoPlayer_central_d135a{top:3rem}
+.App_base_cb80c .NoPlayer_footer_acb25{bottom:4rem}
+.App_base_cb80c .App_commanderControls_d60c9{height:29rem;padding:0 10rem 5rem}
+.App_base_cb80c .Footer_base_df275{padding-bottom:5rem}
+.App_base_cb80c.l4card{width:326rem!important;height:320rem!important}
+.l4card .App_platoon_ee8e8{width:324rem!important;background:#10181d!important}
+#l4bar{height:40rem;flex-shrink:0;display:flex;align-items:center;background:#27353d;padding:0 10rem;color:#edf2f4;font-size:16rem;font-weight:bold}
+#l4bar div{margin-left:7rem;padding:4rem 8rem;background:#394c57;color:#ffbe69;font-size:14rem;cursor:pointer}
+#l4bar div:hover{background:#527083}
+#l4bar span{flex:1}
+.l4card .Slots_base_e5755{padding:0 6rem}
+.l4card .Player_base_ae603,.l4card .NoPlayer_base_c2c8b{height:55rem!important;margin:0 0 3rem!important}
+.l4card .NoPlayer_base_c2c8b{}
+.l4card .Player_base_ae603{border-left:3rem solid #ffb557}
+.l4card .Player_name_d8c94{position:absolute;left:36rem;top:7rem;margin:0;max-width:205rem;color:#fff}
+.l4card .Player_footer_c44ae{left:32rem;right:3rem;bottom:6rem;text-align:left}
+.l4card .Player_vehicleImage_c078c{left:218rem;width:86rem;height:50rem}
+.l4card .Player_topping_f36df{left:15rem;top:16rem}
+.l4card .Player_toppingBack_ef27e{opacity:0}
+.l4card .NoPlayer_central_d135a{top:0;left:20rem}
+.l4card .NoPlayer_footer_acb25{bottom:15rem}
+.l4card .App_commanderControls_d60c9{padding:0 6rem 5rem}
+.l4card .Player_base_ae603 .WTRInfo_wtr_aefd9{position:absolute;right:9rem;top:3rem;margin:0}
+.l4card .Player_base_ae603 .Player_name_d8c94{left:32rem;top:6rem;max-width:175rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.l4card .Player_base_ae603 .Player_vehicleImage_c078c{left:217rem;bottom:0;height:30rem;width:76rem}
+.l4card .Player_base_ae603 .Player_footer_c44ae{left:23rem;right:88rem;bottom:5rem;text-align:left;color:#cbd6dd}
+.l4card .Player_base_ae603 .Player_topping_f36df{width:26rem;position:absolute;left:1rem;top:18rem}
+.l4card .NoPlayer_base_c2c8b .NoPlayer_footer_acb25{bottom:17rem;left:72rem;color:#aabdc8}
+.l4card .Slots_base_e5755{position:relative}
+.l4card .Slots_base_e5755{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;margin:5rem 0;padding:0 7rem}
+.l4card .Slots_base_e5755 .NoPlayer_base_c2c8b,.l4card .Slots_base_e5755 .Player_base_ae603{position:relative;width:100%;height:55rem!important;flex-shrink:0;overflow:hidden;padding:0;margin:0 0 3rem!important}
+.l4card .NoPlayer_base_c2c8b .NoPlayer_central_d135a{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;position:absolute;top:0;left:1rem;height:55rem;width:198rem;color:#b9c9d2;font-size:15rem;text-align:left}
+.l4card .NoPlayer_central_d135a .NoPlayer_image_f8130{width:26rem;height:26rem;margin-right:5rem;flex-shrink:0}
+.l4card .NoPlayer_base_c2c8b .NoPlayer_footer_acb25{left:auto;right:8rem;bottom:17rem;max-width:90rem}
+.l4card .Slots_base_e5755 .Player_base_ae603 .Player_footer_c44ae{position:absolute;left:32rem;right:9rem;bottom:5rem;height:20rem;text-align:right;margin:0;display:flex;flex-direction:row;align-items:center;justify-content:flex-end;color:#d4dfe5}
+.l4card .Player_footer_c44ae .VehicleDescription_base_c38a7{margin-right:auto;max-width:255rem}
+.l4card .Player_base_ae603 .Player_vehicleImage_c078c{display:none}
+.l4card .Player_base_ae603 .Player_readiness__isReady_beca5{bottom:0;left:0}
+.App_base_cb80c.l4card{position:relative}
+.l4card .Header_base_fcc17{display:none!important}
+.l4card .App_chatContainer_a7820{position:absolute!important;left:36rem!important;top:41rem!important;width:250rem!important;height:276rem!important;visibility:hidden;pointer-events:none}
+.l4card.l4chat .App_chatContainer_a7820{visibility:visible;pointer-events:auto;z-index:5}
+#l4bar{position:absolute;top:0;left:0;width:324rem;z-index:8}
+.App_base_cb80c.l4card .App_platoon_ee8e8{margin-top:40rem;height:280rem!important}
+.l4card.l4chat .App_platoon_ee8e8,.l4card.l4fold .App_platoon_ee8e8{display:none!important}
+.App_base_cb80c.l4card.l4chat{background:#10181d}
+.l4card.l4tools .Header_base_fcc17{display:flex!important;height:52rem;flex-shrink:0}
+.l4card.l4tools .Slots_base_e5755 .Player_base_ae603,.l4card.l4tools .Slots_base_e5755 .NoPlayer_base_c2c8b{height:44rem!important;margin:0 0 2rem!important}
+.l4card.l4tools .Footer_message_a9bc1{display:none!important}
+.l4card.l4tools .Player_base_ae603 .Player_name_d8c94{top:2rem}
+.l4card.l4tools .Slots_base_e5755 .Player_base_ae603 .Player_footer_c44ae{bottom:1rem}
+.l4card.l4fold .App_chatContainer_a7820{display:none!important}

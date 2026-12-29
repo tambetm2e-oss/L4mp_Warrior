@@ -1,0 +1,14 @@
+[
+  {
+    "type": "Layout",
+    "id": "R.mods.l4mp.hits.views.HitsWindow",
+    "path": "coui://gui/gameface/mods/l4mp/hits/HitsWindow.html",
+    "parameters": {"entrance": "HitsWindow", "impl": "gameface"}
+  },
+  {
+    "type": "Layout",
+    "id": "R.mods.l4mp.hits.views.HitsLauncher",
+    "path": "coui://gui/gameface/mods/l4mp/hits/HitsLauncher.html",
+    "parameters": {"entrance": "HitsLauncher", "impl": "gameface"}
+  }
+]
