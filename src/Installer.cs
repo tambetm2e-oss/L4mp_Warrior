@@ -54,6 +54,26 @@ public static class Payload {
         string f = Full(name);
         return File.Exists(f) ? File.ReadAllBytes(f) : null;
     }
+
+    // Finds the one wotmod of a module in payload\mods, whatever its version number is
+    // ("l4mp.armor" finds l4mp.armor_0.1.7.wotmod). variant is "cb" or "std" for the HP bars, otherwise null.
+    // To update a module: put the new file into payload\mods, delete the old one, build again.
+    public static string FindMod(string baseName, string variant) {
+        string dir = Full("mods");
+        string pat = "^" + Regex.Escape(baseName) + @"_\d[0-9.]*" + (variant == null ? "" : Regex.Escape("." + variant)) + @"\.wotmod$";
+        var found = new List<string>();
+        if (Directory.Exists(dir)) {
+            foreach (string f in Directory.GetFiles(dir)) {
+                string n = Path.GetFileName(f);
+                if (Regex.IsMatch(n, pat)) found.Add(n);
+            }
+        }
+        if (found.Count == 0) throw new Exception("payload file missing: mods/" + baseName + "_<version>" + (variant == null ? "" : "." + variant) + ".wotmod (keep the payload folder next to the installer)");
+        if (found.Count > 1) throw new Exception("more than one file for " + baseName + " in payload\\mods: " + string.Join(", ", found.ToArray()) + " (keep only one)");
+        return found[0];
+    }
+
+    public static string FindMod(string baseName) { return FindMod(baseName, null); }
 }
 
 public class Inst {
@@ -64,31 +84,31 @@ public class Inst {
     public Inst(Plan p, Action<string> log) { P = p; Log = log; }
 
     static Dictionary<string, string[]> ModFiles = new Dictionary<string, string[]> {
-        { "hits", new string[] { "l4mp.hits_viewer_1.0.164.14", "l4mp.hits_recorder_0.1.6", "l4mp.hits_extra_0.1.5" } },
+        { "hits", new string[] { "l4mp.hits_viewer", "l4mp.hits_recorder", "l4mp.hits_extra" } },
         { "hp", new string[] { "@hp" } },
-        { "distance", new string[] { "l4mp.distance_0.1.6", "l4mp.overhead_distance_0.3.0" } },
-        { "armor", new string[] { "l4mp.armor_0.1.7" } },
-        { "moe", new string[] { "l4mp.moe_battle_0.1.22", "l4mp.moe_garage_0.1.47" } },
-        { "equipment", new string[] { "l4mp.equipment_0.4.8", "l4mp.eqtrophy_0.1.1" } },
-        { "clock", new string[] { "l4mp.clock_0.1.3" } },
-        { "spot_logo", new string[] { "l4mp.spot_logo_0.1.12" } },
-        { "ping", new string[] { "l4mp.ping_0.1.5" } },
-        { "missions", new string[] { "l4mp.missions_0.3.3" } },
-        { "reticle_limit", new string[] { "l4mp.reticle_limit_0.1.0" } },
-        { "pet", new string[] { "l4mp.rewards_0.1.2" } },
-        { "clan", new string[] { "l4mp.rewards_0.1.2" } },
-        { "crew", new string[] { "l4mp.crew_book_claim_0.1.0" } },
-        { "ratings", new string[] { "l4mp.battle_ratings_0.4.8", "l4mp.ratings_guard_0.4.9" } },
-        { "win_rate", new string[] { "l4mp.win_rate_0.2.6" } },
-        { "high_caliber", new string[] { "l4mp.high_caliber_0.1.17" } },
+        { "distance", new string[] { "l4mp.distance", "l4mp.overhead_distance" } },
+        { "armor", new string[] { "l4mp.armor" } },
+        { "moe", new string[] { "l4mp.moe_battle", "l4mp.moe_garage" } },
+        { "equipment", new string[] { "l4mp.equipment", "l4mp.eqtrophy" } },
+        { "clock", new string[] { "l4mp.clock" } },
+        { "spot_logo", new string[] { "l4mp.spot_logo" } },
+        { "ping", new string[] { "l4mp.ping" } },
+        { "missions", new string[] { "l4mp.missions" } },
+        { "reticle_limit", new string[] { "l4mp.reticle_limit" } },
+        { "pet", new string[] { "l4mp.rewards" } },
+        { "clan", new string[] { "l4mp.rewards" } },
+        { "crew", new string[] { "l4mp.crew_book_claim" } },
+        { "ratings", new string[] { "l4mp.battle_ratings", "l4mp.ratings_guard" } },
+        { "win_rate", new string[] { "l4mp.win_rate" } },
+        { "high_caliber", new string[] { "l4mp.high_caliber" } },
         { "zoom", new string[] { "@zoom" } },
-        { "minimap", new string[] { "l4mp.minimap_grid_0.2.1" } },
-        { "advent", new string[] { "l4mp.advent_claim_0.1.2" } },
-        { "platoon", new string[] { "l4mp.platoon_pin_0.2.7" } },
-        { "settings", new string[] { "l4mp.settings_1.2.1" } },
-        { "ring", new string[] { "l4mp.ring_0.2.0" } },
-        { "menutop", new string[] { "l4mp.menutop_0.1.32" } },
-        { "reserves", new string[] { "l4mp.reserves_0.5.11" } },
+        { "minimap", new string[] { "l4mp.minimap_grid" } },
+        { "advent", new string[] { "l4mp.advent_claim" } },
+        { "platoon", new string[] { "l4mp.platoon_pin" } },
+        { "settings", new string[] { "l4mp.settings" } },
+        { "ring", new string[] { "l4mp.ring" } },
+        { "menutop", new string[] { "l4mp.menutop" } },
+        { "reserves", new string[] { "l4mp.reserves" } },
     };
 
     // config file needed by module id
@@ -103,7 +123,6 @@ public class Inst {
     };
 
     // the mandatory L4mp garage logo; replaces every older garage_logo_* file
-    const string LogoWotmod = "l4mp.garage_logo_0.7.6.wotmod";
     const string ResultsRes = "gui/gameface/_dist/production/mono/post_battle/random/bundle.js";
 
     void Say(string s) { Log(s); }
@@ -164,7 +183,7 @@ public class Inst {
 
     // ---- generated / patched payloads ----
     static byte[] ZoomWotmod(int max) {
-        byte[] src = Payload.Get("mods/l4mp.zoom_out_0.2.0.wotmod");
+        byte[] src = Payload.Get("mods/" + Payload.FindMod("l4mp.zoom_out"));
         var items = new List<Util.ZipItem>();
         using (var ms = new MemoryStream(src))
         using (var za = new ZipArchive(ms, ZipArchiveMode.Read)) {
@@ -302,27 +321,29 @@ public class Inst {
                 try {
                     if (f == "@hp") {
                         string v = P.HpCb ? "cb" : "std";
-                        data = Payload.Get("mods/l4mp.hp_0.1.11." + v + ".wotmod");
-                        name = "l4mp.hp_0.1.11.wotmod";
+                        string hf = Payload.FindMod("l4mp.hp", v);
+                        data = Payload.Get("mods/" + hf);
+                        name = hf.Replace("." + v + ".wotmod", ".wotmod");
                     } else if (f == "@zoom") {
                         data = ZoomWotmod(P.Zoom);
-                        name = "l4mp.zoom_out_0.2.0.wotmod";
+                        name = Payload.FindMod("l4mp.zoom_out");
                     } else {
-                        data = Payload.Get("mods/" + f + ".wotmod");
-                        name = f + ".wotmod";
+                        name = Payload.FindMod(f);
+                        data = Payload.Get("mods/" + name);
                     }
                 } catch (Exception e) { throw new Exception(f + ": " + e.Message); }
                 want[name] = data;
             }
         }
         if (P.Reticle == 1) {
-            want["l4mp.reticle_size_0.2.0.wotmod"] = Payload.Get("mods/l4mp.reticle_size_0.2.0.wotmod");
+            string rsf = Payload.FindMod("l4mp.reticle_size");
+            want[rsf] = Payload.Get("mods/" + rsf);
             any = true;
         }
         if (any) {
             // the L4mp logo is not a choice: it always goes with any L4mp module
-            try { want[LogoWotmod] = Payload.Get("mods/" + LogoWotmod); }
-            catch (Exception e) { throw new Exception(LogoWotmod + ": " + e.Message); }
+            try { string lgf = Payload.FindMod("l4mp.garage_logo"); want[lgf] = Payload.Get("mods/" + lgf); }
+            catch (Exception e) { throw new Exception("l4mp.garage_logo: " + e.Message); }
             Say("net.openwg.gameface_1.2.2.wotmod");
             Put(modsDir + "net.openwg/net.openwg.gameface_1.2.2.wotmod", Payload.Get("mods/net.openwg.gameface_1.2.2.wotmod"));
         }

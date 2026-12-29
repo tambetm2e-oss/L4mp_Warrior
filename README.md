@@ -38,8 +38,11 @@ L4mp is not affiliated with Wargaming.net.
 
 The installer contains no network code. The only web address in the code is the optional donation link, which opens in the browser when the player clicks it.
 
+## Updating a module / making a release
+Put the new `.wotmod` into `payload\mods` and delete the old file of the same module (the installer finds each module's file by its name, whatever the version number is; two versions of one module stop the build). Then run `release.cmd`: it checks the payload, builds the installer, rewrites `SHA256SUMS.txt` and the hash below, and makes `out\L4mp-<version>-UNZIP-FIRST.zip`. Needs the .NET SDK (8 or newer); it makes no network connection.
+
 ## Release file and checks
-- Released installer (`L4mp-Installer.exe` as built from this source, shipped as `START-HERE-L4mp-Installer.exe`): SHA-256 `876a85dbbc8bfc5596e3c72b4eda764d438ecc44801e95f4937aff9690709a2b`
+- Released installer (`L4mp-Installer.exe` as built from this source, shipped as `START-HERE-L4mp-Installer.exe`): SHA-256 `d0f01f1210d37064cb5a56f8576e229b442432dd68682e70e5e055d06a77714f`
 - The release zip contains exactly: `START-HERE-L4mp-Installer.exe`, `payload\` (identical to this repository's `payload\`), `READ-ME-FIRST.txt`.
 - Note: building the source yourself produces an equivalent installer, but the file hash can differ between computers.
 

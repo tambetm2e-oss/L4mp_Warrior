@@ -22,7 +22,8 @@ public static class Theme {
     public static readonly Color Sel = Color.FromArgb(22, 52, 72);
 
     public static Font F(float pt, bool bold) {
-        return new Font("Segoe UI", pt, bold ? FontStyle.Bold : FontStyle.Regular);
+        float s = pt < 9f ? pt + 2f : (pt < 9.5f ? pt + 1f : pt);
+        return new Font("Segoe UI", s, bold ? FontStyle.Bold : FontStyle.Regular);
     }
 
     public static Button MakeButton(string text, int x, int y, int w, int h, bool primary) {
@@ -434,7 +435,7 @@ public class MainForm : Form {
         lblReticle = Theme.MakeLabel("", 16, 152, 420, 20, false, 9f);
         Controls.Add(lblReticle);
         var rp = new Panel();
-        rp.SetBounds(16, 174, 420, 78);
+        rp.SetBounds(16, 174, 420, 92);
         rp.BackColor = Theme.Panel;
         rp.BorderStyle = BorderStyle.FixedSingle;
         Controls.Add(rp);
@@ -444,13 +445,13 @@ public class MainForm : Form {
         rbBrs.CheckedChanged += delegate { if (rbBrs.Checked) reticle = 1; };
         rp.Controls.Add(rbStd);
         rp.Controls.Add(rbBrs);
-        lblRetNote = Theme.MakeLabel("", 28, 50, 386, 26, true, 7.5f);
+        lblRetNote = Theme.MakeLabel("", 28, 50, 390, 38, false, 7.5f);
         rp.Controls.Add(lblRetNote);
 
-        lblMods = Theme.MakeLabel("", 16, 260, 420, 20, false, 9f);
+        lblMods = Theme.MakeLabel("", 16, 272, 420, 20, false, 9f);
         Controls.Add(lblMods);
         listPanel = new Panel();
-        listPanel.SetBounds(16, 282, 420, 252);
+        listPanel.SetBounds(16, 294, 420, 240);
         listPanel.BackColor = Theme.Panel;
         listPanel.BorderStyle = BorderStyle.FixedSingle;
         listPanel.AutoScroll = true;
@@ -464,41 +465,41 @@ public class MainForm : Form {
         for (int m = 100; m <= 400; m += 100) cbZoom.Items.Add(m + " m");
         cbZoom.SelectedIndexChanged += delegate { if (cbZoom.SelectedIndex >= 0) zoom = (cbZoom.SelectedIndex + 1) * 100; };
         Controls.Add(cbZoom);
-        lblCloseWot = Theme.MakeLabel("", 16, 584, 420, 70, true, 8f);
+        lblCloseWot = Theme.MakeLabel("", 16, 580, 420, 100, false, 8f);
         Controls.Add(lblCloseWot);
 
         // right column
         lblDetails = Theme.MakeLabel("", 452, 152, 412, 20, false, 9f);
         Controls.Add(lblDetails);
         var dp = new Panel();
-        dp.SetBounds(452, 174, 412, 104);
+        dp.SetBounds(452, 174, 412, 140);
         dp.BackColor = Theme.Panel;
         dp.BorderStyle = BorderStyle.FixedSingle;
         Controls.Add(dp);
-        lblDesc = Theme.MakeLabel("", 8, 6, 394, 92, true, 8.5f);
+        lblDesc = Theme.MakeLabel("", 8, 6, 394, 128, false, 11f);
         dp.Controls.Add(lblDesc);
-        btnPreview = Theme.MakeButton("", 452, 286, 203, 28, false);
+        btnPreview = Theme.MakeButton("", 452, 322, 203, 28, false);
         btnPreview.Click += delegate { OnPreview(); };
         Controls.Add(btnPreview);
-        btnWhats = Theme.MakeButton("", 661, 286, 203, 28, false);
+        btnWhats = Theme.MakeButton("", 661, 322, 203, 28, false);
         btnWhats.Click += delegate { using (var f = new TextForm(Data.T("whatsNew"), Data.Whats())) f.ShowDialog(this); };
         Controls.Add(btnWhats);
-        lblLicHead = Theme.MakeLabel("", 452, 326, 412, 20, false, 9f);
+        lblLicHead = Theme.MakeLabel("", 452, 362, 412, 20, false, 9f);
         lblLicHead.ForeColor = Theme.Green;
         Controls.Add(lblLicHead);
         var lp = new Panel();
-        lp.SetBounds(452, 348, 412, 122);
+        lp.SetBounds(452, 384, 412, 140);
         lp.BackColor = Theme.Panel;
         lp.BorderStyle = BorderStyle.FixedSingle;
         Controls.Add(lp);
-        lblLic = Theme.MakeLabel("", 8, 6, 394, 110, true, 7.5f);
+        lblLic = Theme.MakeLabel("", 8, 6, 394, 128, false, 7.5f);
         lp.Controls.Add(lblLic);
-        btnLicense = Theme.MakeButton("", 452, 478, 412, 28, false);
+        btnLicense = Theme.MakeButton("", 452, 532, 412, 28, false);
         btnLicense.Click += delegate { using (var f = new TextForm(Data.T("readLic"), Data.LicenseText)) f.ShowDialog(this); };
         Controls.Add(btnLicense);
-        lblHp = Theme.MakeLabel("", 452, 516, 412, 20, false, 9f);
+        lblHp = Theme.MakeLabel("", 452, 568, 412, 20, false, 9f);
         Controls.Add(lblHp);
-        cbHp = MakeCombo(452, 538, 412);
+        cbHp = MakeCombo(452, 590, 412);
         cbHp.SelectedIndexChanged += delegate { if (cbHp.SelectedIndex >= 0) hpCb = cbHp.SelectedIndex == 1; };
         Controls.Add(cbHp);
         btnBefore = Theme.MakeButton("", 452, 634, 203, 38, false);

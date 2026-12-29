@@ -1,5 +1,8 @@
-L4mp 1.1.7 for World of Tanks EU 2.4.2.2
+﻿L4mp 1.1.7 for World of Tanks EU 2.4.2.2
 ==========================================
+English | Polski | Deutsch | Русский | Eesti
+
+[ English ]
 
 HOW TO INSTALL (4 steps)
 1. Unpack the WHOLE zip (right-click the zip -> Extract All). Do NOT run the installer from inside the zip.
@@ -25,6 +28,89 @@ L4mp is free. If it helps you, you can optionally support it here: https://paypa
 L4mp is not affiliated with Wargaming.net.
 
 ------------------------------------------
+
+[ Polski ]
+
+JAK ZAINSTALOWAĆ (4 kroki)
+1. Rozpakuj CAŁE archiwum zip (prawy przycisk na pliku zip -> Wyodrębnij wszystko / Extract All). NIE uruchamiaj instalatora z wnętrza archiwum.
+2. Zamknij World of Tanks.
+3. Otwórz plik "START-HERE-L4mp-Installer.exe".
+4. Wybierz moduły i kliknij Install.
+
+Trzymaj te elementy razem w jednym folderze:
+  START-HERE-L4mp-Installer.exe   <- jedyny plik, który otwierasz
+  payload\                        <- nie otwieraj i nie usuwaj (zawiera moduły)
+  READ-ME-FIRST.txt
+
+Jeśli Windows pokaże komunikat "Windows protected your PC" (Windows ochronił twój komputer): kliknij "More info" (Więcej informacji), potem "Run anyway" (Uruchom mimo to).
+Komunikat pojawia się dlatego, że plik nie jest podpisany cyfrowo, a nie dlatego, że jest szkodliwy.
+Jeśli Windows pokaże komunikat "You must install .NET Desktop Runtime": kliknij "Download it now", zainstaluj go jednorazowo (za darmo, od Microsoftu),
+potem otwórz ponownie START-HERE-L4mp-Installer.exe. Bezpośrednia strona: https://dotnet.microsoft.com/download/dotnet/8.0
+(wybierz ".NET Desktop Runtime 8" dla Windows x64; działa wersja 8, 9 lub 10).
+
+Instalator usuwa stare pliki L4mp i zastępuje pliki o tych samych nazwach.
+Twoje własne ustawienia L4mp zostają zachowane.
+
+L4mp jest darmowy. Jeśli ci pomaga, możesz dobrowolnie wesprzeć go tutaj: https://paypal.me/L4mpSupport. Dziękujemy!
+L4mp nie jest powiązany z Wargaming.net.
+
+------------------------------------------
+
+[ Deutsch ]
+
+SO INSTALLIERST DU (4 Schritte)
+1. Entpacke die GESAMTE Zip-Datei (Rechtsklick auf die Zip-Datei -> Alle extrahieren / Extract All). Starte den Installer NICHT aus der Zip-Datei heraus.
+2. Schließe World of Tanks.
+3. Öffne die Datei "START-HERE-L4mp-Installer.exe".
+4. Wähle die Module aus und klicke auf Install.
+
+Lass diese Dateien zusammen im selben Ordner:
+  START-HERE-L4mp-Installer.exe   <- die einzige Datei, die du öffnest
+  payload\                        <- nicht öffnen und nicht löschen (enthält die Module)
+  READ-ME-FIRST.txt
+
+Wenn Windows "Windows protected your PC" (Der Computer wurde durch Windows geschützt) anzeigt: klicke auf "More info" (Weitere Informationen), dann auf "Run anyway" (Trotzdem ausführen).
+Die Meldung erscheint, weil die Datei nicht digital signiert ist, nicht weil sie schädlich wäre.
+Wenn Windows "You must install .NET Desktop Runtime" anzeigt: klicke auf "Download it now", installiere es einmalig (kostenlos, von Microsoft)
+und öffne dann START-HERE-L4mp-Installer.exe erneut. Direkte Seite: https://dotnet.microsoft.com/download/dotnet/8.0
+(wähle ".NET Desktop Runtime 8" für Windows x64; Version 8, 9 oder 10 funktioniert).
+
+Der Installer entfernt alte L4mp-Dateien und ersetzt Dateien mit gleichem Namen.
+Deine eigenen L4mp-Einstellungen bleiben erhalten.
+
+L4mp ist kostenlos. Wenn es dir hilft, kannst du es hier freiwillig unterstützen: https://paypal.me/L4mpSupport. Danke!
+L4mp steht in keiner Verbindung zu Wargaming.net.
+
+------------------------------------------
+
+[ Русский ]
+
+КАК УСТАНОВИТЬ (4 шага)
+1. Распакуйте ВЕСЬ zip-архив (правый клик по архиву -> Извлечь все / Extract All). НЕ запускайте установщик из архива.
+2. Закройте World of Tanks.
+3. Откройте файл "START-HERE-L4mp-Installer.exe".
+4. Выберите модули и нажмите Install.
+
+Храните эти файлы вместе в одной папке:
+  START-HERE-L4mp-Installer.exe   <- единственный файл, который вы открываете
+  payload\                        <- не открывайте и не удаляйте (в ней находятся модули)
+  READ-ME-FIRST.txt
+
+Если Windows показывает "Windows protected your PC" (Windows защитила ваш компьютер): нажмите "More info" (Подробнее), затем "Run anyway" (Выполнить в любом случае).
+Это сообщение появляется потому, что у файла нет цифровой подписи, а не потому, что он вреден.
+Если Windows показывает "You must install .NET Desktop Runtime": нажмите "Download it now", установите его один раз (бесплатно, от Microsoft),
+затем снова откройте START-HERE-L4mp-Installer.exe. Прямая страница: https://dotnet.microsoft.com/download/dotnet/8.0
+(выберите ".NET Desktop Runtime 8" для Windows x64; подходит версия 8, 9 или 10).
+
+Установщик удаляет старые файлы L4mp и заменяет файлы с теми же именами.
+Ваши собственные настройки L4mp сохраняются.
+
+L4mp бесплатен. Если он вам помогает, вы можете по желанию поддержать проект здесь: https://paypal.me/L4mpSupport. Спасибо!
+L4mp не связан с Wargaming.net.
+
+------------------------------------------
+
+[ Eesti ]
 
 KUIDAS PAIGALDADA (4 sammu)
 1. Paki lahti KOGU zip (parem klõps zipil -> Extract All). ÄRA käivita paigaldajat zipi seest.

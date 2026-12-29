@@ -46,4 +46,4 @@ aa4ff1da805b7ef445ebd4e9421ab2e51c86c0434535bb9629bbad47848dc5ac  payload/swf_se
 9c0e913d707c0b468d140e8d7f34afd63370303cdc43104e9ee284cd169adefb  payload/ui/brand.png
 64b893b28c2c8002a4277254b1c58d0ed7ccbbee00e9d3402f4e02f0a2a42eeb  payload/ui/prev_battle_hits.jpg
 9a82b84a8c7e95bc0e98c616e753d88e2f37195f755893922cc968189c84055f  payload/ui/prev_win_rate.png
-876a85dbbc8bfc5596e3c72b4eda764d438ecc44801e95f4937aff9690709a2b  START-HERE-L4mp-Installer.exe (release; built as L4mp-Installer.exe)
+d0f01f1210d37064cb5a56f8576e229b442432dd68682e70e5e055d06a77714f  START-HERE-L4mp-Installer.exe (release; built as L4mp-Installer.exe)
