@@ -27,6 +27,17 @@ L4mp is not affiliated with Wargaming.net.
 - The installer itself makes no network connection. The donation link opens in the browser only if the player clicks it.
 - Some modules use the network while the game runs (shown in each module's description in the installer): player statistics from the Wargaming public API, expected-value tables from XVM and Tomato.gg, and (Marks of Excellence in the Garage) unicum.gg and the Wargaming API. These downloads contain no passwords.
 
+## Where to read what the installer does
+| File | What it does |
+|---|---|
+| `src\Installer.cs` | Copies the chosen files from `payload\` into the game folder, removes old L4mp files, writes the checksum list; the list of fog-protected files is checked so that only map `environment.xml` paths are accepted (no `..`, no drive letters, no absolute paths) |
+| `src\Fog.cs` | Atmospheric Fog. Reads the map environment files (`spaces\...\environments\...\environment.xml`) from the player's own installed game, moves the fog start distance (`startDistance`) to at least 565 m, and writes the changed copies to `res_mods`. Maps where fog is a game rule are never changed. The SHA-256 of every original and changed file is saved in `mods\configs\l4mp` |
+| `src\Data.cs` | Module list and all texts (English, Estonian, Polish, German, Russian) |
+| `src\Ui.cs`, `src\Strings.cs`, `src\Util.cs`, `src\Program.cs` | Installer window, texts, helpers, start-up |
+| `payload\` | Every file the installer can place into the game |
+
+The installer contains no network code. The only web address in the code is the optional donation link, which opens in the browser when the player clicks it.
+
 ## Release file and checks
 - Released installer (`L4mp-Installer.exe` as built from this source, shipped as `START-HERE-L4mp-Installer.exe`): SHA-256 `876a85dbbc8bfc5596e3c72b4eda764d438ecc44801e95f4937aff9690709a2b`
 - The release zip contains exactly: `START-HERE-L4mp-Installer.exe`, `payload\` (identical to this repository's `payload\`), `READ-ME-FIRST.txt`.
