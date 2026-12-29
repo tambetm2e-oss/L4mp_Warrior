@@ -1,8 +1,0 @@
-[
-  {
-    "type": "Layout",
-    "id": "R.mods.l4mp.settings.views.SettingsPanel",
-    "path": "coui://gui/gameface/mods/l4mp/settings/SettingsPanel.html",
-    "parameters": {"entrance": "SettingsPanel", "impl": "gameface"}
-  }
-]

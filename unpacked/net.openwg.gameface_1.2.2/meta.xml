@@ -1,6 +1,0 @@
-<root>
-    <id>net.openwg.gameface</id>
-    <version>1.2.2</version>
-    <name>net.openwg.gameface</name>
-    <description>Generate res_map.json file with mod items for ingame UiResourceManager, provide Gameface injector and wrappers</description>
-</root>

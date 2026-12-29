@@ -1,1 +1,0 @@
-<root><id>l4mp.win_rate</id><version>0.2.6</version><name>L4mp Win Rate</name><author>L4mp</author><description>Shows random-battle win rate next to player names in the battle panel (official Wargaming API). Works on its own, without the HP module (needs the matching battle.swf).</description></root>

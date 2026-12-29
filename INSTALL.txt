@@ -1,0 +1,9 @@
+L4mp 1.1.7 for World of Tanks EU 2.4.2.2
+=========================================
+1. Unpack the WHOLE zip to a folder (do not run the exe from inside the zip).
+   Keep "L4mp-Installer.exe" and the "payload" folder together.
+2. Close the game, run L4mp-Installer.exe, choose the game folder and the modules, press Install.
+
+Requires the .NET Desktop Runtime 8 or newer. If it is missing, Windows shows "You must install .NET Desktop Runtime": click "Download it now", install it once, then open the installer again (https://dotnet.microsoft.com/download/dotnet/8.0).
+The installer removes old L4mp files and replaces files with the same names.
+L4mp is not affiliated with Wargaming.net.
